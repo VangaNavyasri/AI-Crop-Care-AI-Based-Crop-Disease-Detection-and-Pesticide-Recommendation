@@ -190,7 +190,7 @@ The current implementation is a prototype, with trained model integration identi
 
 **GitHub Repository:**
 
-https://github.com/VangaNavyasri/AI-Based-Crop-Disease-Detection-and-Pesticide-Recommendation
+https://github.com/VangaNavyasri/AI-Crop-Care-AI-Based-Crop-Disease-Detection-and-Pesticide-Recommendation
 
 **Project Title:** AI-Based Crop Disease Detection and Pesticide Recommendation
 
@@ -200,4 +200,4 @@ https://github.com/VangaNavyasri/AI-Based-Crop-Disease-Detection-and-Pesticide-R
 
 **Framework:** Streamlit
 
-Framework: Streamlit
+
