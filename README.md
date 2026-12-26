@@ -108,9 +108,11 @@ The repository currently does not include trained model weights, so trained-mode
 
 B. AI Tools Used During Development
 ChatGPT: Assistance with project planning, Python code development, debugging, documentation, and understanding implementation concep
-10. Team Member
+10. Team Members
 S.no	Name
-| 1 | Navya Sri Vanga |
+| 1 | Leela Raparthi |
+
+| 2 | Navya Sri Vanga |
 
 11. Future Enhancements
 Integrate a properly trained crop disease classification model.
